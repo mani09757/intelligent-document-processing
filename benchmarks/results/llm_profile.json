@@ -1,0 +1,53 @@
+{
+  "cpu_count": 16,
+  "results": [
+    {
+      "threads": 4,
+      "prompt_tokens": 949,
+      "ttft_s": 13.45,
+      "prefill_tok_per_s": 70.5,
+      "decode_tok_per_s": 17.8,
+      "total_s_for_40_tokens": 13.82
+    },
+    {
+      "threads": 6,
+      "prompt_tokens": 949,
+      "ttft_s": 9.77,
+      "prefill_tok_per_s": 97.1,
+      "decode_tok_per_s": 21.9,
+      "total_s_for_40_tokens": 10.05
+    },
+    {
+      "threads": 8,
+      "prompt_tokens": 949,
+      "ttft_s": 8.89,
+      "prefill_tok_per_s": 106.8,
+      "decode_tok_per_s": 20.4,
+      "total_s_for_40_tokens": 9.17
+    },
+    {
+      "threads": 12,
+      "prompt_tokens": 949,
+      "ttft_s": 8.26,
+      "prefill_tok_per_s": 114.8,
+      "decode_tok_per_s": 20.1,
+      "total_s_for_40_tokens": 8.56
+    },
+    {
+      "threads": 12,
+      "prompt_tokens": 481,
+      "ttft_s": 3.95,
+      "prefill_tok_per_s": 121.6,
+      "decode_tok_per_s": 19.7,
+      "total_s_for_40_tokens": 4.26
+    },
+    {
+      "threads": 12,
+      "prompt_tokens": 1423,
+      "ttft_s": 12.55,
+      "prefill_tok_per_s": 113.4,
+      "decode_tok_per_s": 16.9,
+      "total_s_for_40_tokens": 12.91
+    }
+  ]
+}

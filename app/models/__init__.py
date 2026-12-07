@@ -1,4 +1,4 @@
-from app.database import Base
-from app.models.document import Document, DocumentPage, DocumentStatus, ExtractionStatus
+from app.models.document import Document, DocumentChunk, DocumentPage, DocumentStatus
+from app.models.user import User
 
-__all__ = ["Base", "Document", "DocumentPage", "DocumentStatus", "ExtractionStatus"]
+__all__ = ["User", "Document", "DocumentChunk", "DocumentPage", "DocumentStatus"]

@@ -1,0 +1,1621 @@
+{
+  "app_root": "C:\\Users\\kunti\\Desktop\\projects\\intelligent-document-processing",
+  "model_init_seconds": 12.28,
+  "ingestion": {
+    "northwind_annual_report.pdf": {
+      "ok": true,
+      "seconds": 0.25,
+      "chunks": 4,
+      "status": "completed",
+      "error": null
+    },
+    "corvex_services_agreement.pdf": {
+      "ok": true,
+      "seconds": 0.16,
+      "chunks": 3,
+      "status": "completed",
+      "error": null
+    },
+    "aquapure_x200_manual.pdf": {
+      "ok": true,
+      "seconds": 0.11,
+      "chunks": 3,
+      "status": "completed",
+      "error": null
+    },
+    "sad_speech_paper.pdf": {
+      "ok": true,
+      "seconds": 0.15,
+      "chunks": 3,
+      "status": "completed",
+      "error": null
+    },
+    "cloud_notes.pdf": {
+      "ok": true,
+      "seconds": 4.79,
+      "chunks": 194,
+      "status": "completed",
+      "error": null
+    },
+    "vmax_study_guide.pdf": {
+      "ok": true,
+      "seconds": 1.36,
+      "chunks": 45,
+      "status": "completed",
+      "error": null
+    },
+    "smart_bank_report.pdf": {
+      "ok": true,
+      "seconds": 1.23,
+      "chunks": 49,
+      "status": "completed",
+      "error": null
+    },
+    "human_nature_book.pdf": {
+      "ok": true,
+      "seconds": 50.26,
+      "chunks": 1611,
+      "status": "completed",
+      "error": null
+    },
+    "northwind_annual_report_scanned.pdf": {
+      "ok": true,
+      "seconds": 10.61,
+      "chunks": 4,
+      "status": "completed",
+      "error": null
+    },
+    "aquapure_x200_manual_rotated_scan.pdf": {
+      "ok": true,
+      "seconds": 7.81,
+      "chunks": 3,
+      "status": "completed",
+      "error": null
+    },
+    "corvex_services_agreement_mixed.pdf": {
+      "ok": true,
+      "seconds": 2.77,
+      "chunks": 3,
+      "status": "completed",
+      "error": null
+    }
+  },
+  "overall": {
+    "questions": 78,
+    "answer_accuracy": 0.872,
+    "answerable_correct": "60/67",
+    "abstention_correct": "8/11",
+    "false_abstentions": 3,
+    "citation_ok_when_correct": "56/60",
+    "median_seconds": 4.987,
+    "p90_seconds": 6.292
+  },
+  "by_document": {
+    "northwind_annual_report.pdf": {
+      "questions": 12,
+      "answer_accuracy": 0.917,
+      "answerable_correct": "10/10",
+      "abstention_correct": "1/2",
+      "false_abstentions": 0,
+      "citation_ok_when_correct": "10/10",
+      "median_seconds": 4.399,
+      "p90_seconds": 5.515
+    },
+    "corvex_services_agreement.pdf": {
+      "questions": 11,
+      "answer_accuracy": 0.818,
+      "answerable_correct": "8/9",
+      "abstention_correct": "1/2",
+      "false_abstentions": 1,
+      "citation_ok_when_correct": "8/8",
+      "median_seconds": 5.543,
+      "p90_seconds": 5.792
+    },
+    "aquapure_x200_manual.pdf": {
+      "questions": 9,
+      "answer_accuracy": 0.889,
+      "answerable_correct": "7/8",
+      "abstention_correct": "1/1",
+      "false_abstentions": 1,
+      "citation_ok_when_correct": "7/7",
+      "median_seconds": 3.549,
+      "p90_seconds": 4.248
+    },
+    "sad_speech_paper.pdf": {
+      "questions": 9,
+      "answer_accuracy": 0.889,
+      "answerable_correct": "7/8",
+      "abstention_correct": "1/1",
+      "false_abstentions": 0,
+      "citation_ok_when_correct": "7/7",
+      "median_seconds": 3.392,
+      "p90_seconds": 5.276
+    },
+    "cloud_notes.pdf": {
+      "questions": 7,
+      "answer_accuracy": 1.0,
+      "answerable_correct": "6/6",
+      "abstention_correct": "1/1",
+      "false_abstentions": 0,
+      "citation_ok_when_correct": "5/6",
+      "median_seconds": 5.497,
+      "p90_seconds": 6.292
+    },
+    "vmax_study_guide.pdf": {
+      "questions": 8,
+      "answer_accuracy": 0.875,
+      "answerable_correct": "6/7",
+      "abstention_correct": "1/1",
+      "false_abstentions": 0,
+      "citation_ok_when_correct": "5/6",
+      "median_seconds": 6.039,
+      "p90_seconds": 6.614
+    },
+    "smart_bank_report.pdf": {
+      "questions": 4,
+      "answer_accuracy": 0.5,
+      "answerable_correct": "1/3",
+      "abstention_correct": "1/1",
+      "false_abstentions": 0,
+      "citation_ok_when_correct": "1/1",
+      "median_seconds": 5.189,
+      "p90_seconds": 5.842
+    },
+    "human_nature_book.pdf": {
+      "questions": 3,
+      "answer_accuracy": 0.667,
+      "answerable_correct": "2/3",
+      "abstention_correct": "0/0",
+      "false_abstentions": 1,
+      "citation_ok_when_correct": "0/2",
+      "median_seconds": 5.713,
+      "p90_seconds": 8.778
+    },
+    "northwind_annual_report_scanned.pdf": {
+      "questions": 5,
+      "answer_accuracy": 1.0,
+      "answerable_correct": "4/4",
+      "abstention_correct": "1/1",
+      "false_abstentions": 0,
+      "citation_ok_when_correct": "4/4",
+      "median_seconds": 5.811,
+      "p90_seconds": 7.68
+    },
+    "aquapure_x200_manual_rotated_scan.pdf": {
+      "questions": 3,
+      "answer_accuracy": 1.0,
+      "answerable_correct": "3/3",
+      "abstention_correct": "0/0",
+      "false_abstentions": 0,
+      "citation_ok_when_correct": "3/3",
+      "median_seconds": 4.315,
+      "p90_seconds": 4.325
+    },
+    "corvex_services_agreement_mixed.pdf": {
+      "questions": 3,
+      "answer_accuracy": 1.0,
+      "answerable_correct": "3/3",
+      "abstention_correct": "0/0",
+      "false_abstentions": 0,
+      "citation_ok_when_correct": "3/3",
+      "median_seconds": 4.764,
+      "p90_seconds": 7.86
+    }
+  },
+  "cross_document": {
+    "questions": 4,
+    "answer_accuracy": 0.75,
+    "answerable_correct": "3/3",
+    "abstention_correct": "0/1",
+    "false_abstentions": 0,
+    "citation_ok_when_correct": "3/3",
+    "median_seconds": 6.497,
+    "p90_seconds": 7.006
+  },
+  "results": [
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "What was group revenue in 2025?",
+      "abstain_expected": false,
+      "answer": "\u00a3412.6 million",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.603,
+      "error": null,
+      "raw_answer": "\u00a3412.6 million",
+      "max_dense": 0.53,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "Who became Chief Executive Officer in 2025?",
+      "abstain_expected": false,
+      "answer": "Margaret Okafor became Chief Executive Officer in 2025.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.637,
+      "error": null,
+      "raw_answer": "Margaret Okafor became Chief Executive Officer in 2025.",
+      "max_dense": 0.372,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "What is the total dividend per share for the year?",
+      "abstain_expected": false,
+      "answer": "The total dividend for the year is 6.5 pence per share.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 1.991,
+      "error": null,
+      "raw_answer": "The total dividend for the year is 6.5 pence per share.",
+      "max_dense": 0.334,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "How much revenue did the solar segment generate?",
+      "abstain_expected": false,
+      "answer": "\u00a3119.4 million",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.467,
+      "error": null,
+      "raw_answer": "\u00a3119.4 million",
+      "max_dense": 0.653,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "How many people did the Group employ at the end of 2025?",
+      "abstain_expected": false,
+      "answer": "1,184",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 2.837,
+      "error": null,
+      "raw_answer": "1,184",
+      "max_dense": 0.351,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "Which country supplies most of the turbine blades?",
+      "abstain_expected": false,
+      "answer": "Denmark",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.014,
+      "error": null,
+      "raw_answer": "Denmark",
+      "max_dense": 0.434,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "What leverage does the banking covenant allow?",
+      "abstain_expected": false,
+      "answer": "The banking covenant allows leverage of 3.5 times EBITDA.",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.864,
+      "error": null,
+      "raw_answer": "The banking covenant allows leverage of 3.5 times EBITDA.",
+      "max_dense": 0.527,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "Who audited the financial statements?",
+      "abstain_expected": false,
+      "answer": "Harland & Pike LLP",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 0.395,
+      "error": null,
+      "raw_answer": "Harland & Pike LLP",
+      "max_dense": 0.328,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "What installed capacity does the company target by 2028?",
+      "abstain_expected": false,
+      "answer": "The company targets 1.5 GW of installed capacity by 2028, of which at least 300 MW will be battery storage.",
+      "source_pages": [
+        4
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.515,
+      "error": null,
+      "raw_answer": "The company targets 1.5 GW of installed capacity by 2028, of which at least 300 MW will be battery storage.",
+      "max_dense": 0.566,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "How did operating profit change compared with 2024?",
+      "abstain_expected": false,
+      "answer": "Operating profit increased to \u00a358.3 million (2024: \u00a349.7 million).",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.861,
+      "error": null,
+      "raw_answer": "Operating profit increased to \u00a358.3 million (2024: \u00a349.7 million).",
+      "max_dense": 0.431,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "What was the company's carbon intensity per MWh?",
+      "abstain_expected": true,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.399,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.317,
+      "correct": true,
+      "abstained": true,
+      "citation_ok": null
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": true,
+      "question": "Who is the Chief Financial Officer?",
+      "abstain_expected": true,
+      "answer": "The Chief Financial Officer is Margaret Okafor.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.697,
+      "error": null,
+      "raw_answer": "The Chief Financial Officer is Margaret Okafor.",
+      "max_dense": 0.362,
+      "correct": false,
+      "abstained": false,
+      "citation_ok": null
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "When does the agreement take effect?",
+      "abstain_expected": false,
+      "answer": "The agreement takes effect on 1 March 2026.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.67,
+      "error": null,
+      "raw_answer": "The agreement takes effect on 1 March 2026.",
+      "max_dense": 0.401,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "How long is the initial term?",
+      "abstain_expected": false,
+      "answer": "The initial term of the Agreement is thirty-six (36) months.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.601,
+      "error": null,
+      "raw_answer": "The initial term of the Agreement is thirty-six (36) months.",
+      "max_dense": 0.307,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "What is the monthly service fee?",
+      "abstain_expected": false,
+      "answer": "The monthly service fee is USD 18,500.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.852,
+      "error": null,
+      "raw_answer": "The monthly service fee is USD 18,500.",
+      "max_dense": 0.606,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "What uptime does the provider commit to?",
+      "abstain_expected": false,
+      "answer": "The provider commits to making the hosted platform available 99.9% of the time in each calendar month, excluding scheduled maintenance announced at least 48 hours in advance.",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 2.034,
+      "error": null,
+      "raw_answer": "The provider commits to making the hosted platform available 99.9% of the time in each calendar month, excluding scheduled maintenance announced at least 48 hours in advance.",
+      "max_dense": 0.439,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "Within how many hours must a personal data breach be notified?",
+      "abstain_expected": false,
+      "answer": "72 hours",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.843,
+      "error": null,
+      "raw_answer": "72 hours",
+      "max_dense": 0.393,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "What is the maximum service credit?",
+      "abstain_expected": false,
+      "answer": "The maximum service credit is 30% of the monthly fee.",
+      "source_pages": [
+        2,
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.996,
+      "error": null,
+      "raw_answer": "The maximum service credit is 30% of the monthly fee.",
+      "max_dense": 0.461,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "Which law governs the agreement?",
+      "abstain_expected": false,
+      "answer": "The Agreement is governed by the laws of the State of New York.",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.703,
+      "error": null,
+      "raw_answer": "The Agreement is governed by the laws of the State of New York.",
+      "max_dense": 0.409,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "How long do confidentiality obligations survive after termination?",
+      "abstain_expected": false,
+      "answer": "Confidentiality obligations survive for five (5) years after termination.",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 0.761,
+      "error": null,
+      "raw_answer": "Confidentiality obligations survive for five (5) years after termination.",
+      "max_dense": 0.599,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "How much notice is required to stop automatic renewal?",
+      "abstain_expected": false,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.161,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.379,
+      "correct": false,
+      "abstained": true,
+      "citation_ok": false
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "What is the early termination fee?",
+      "abstain_expected": true,
+      "answer": "The early termination fee is USD 18,500.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.792,
+      "error": null,
+      "raw_answer": "The early termination fee is USD 18,500.",
+      "max_dense": 0.416,
+      "correct": false,
+      "abstained": false,
+      "citation_ok": null
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": true,
+      "question": "Who signed the agreement on behalf of the Provider?",
+      "abstain_expected": true,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.543,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.376,
+      "correct": true,
+      "abstained": true,
+      "citation_ok": null
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": true,
+      "question": "What is the storage tank capacity?",
+      "abstain_expected": false,
+      "answer": "The storage tank capacity is 8 litres.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.873,
+      "error": null,
+      "raw_answer": "The storage tank capacity is 8 litres.",
+      "max_dense": 0.274,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": true,
+      "question": "What does error code E2 mean?",
+      "abstain_expected": false,
+      "answer": "Error code E2 means \"Leak detected. Turn off the water supply and contact service.\"",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.248,
+      "error": null,
+      "raw_answer": "Error code E2 means \"Leak detected. Turn off the water supply and contact service.\"",
+      "max_dense": 0.41,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": true,
+      "question": "How often should the RO membrane be replaced?",
+      "abstain_expected": false,
+      "answer": "The RO membrane should be replaced every 24 months.",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.158,
+      "error": null,
+      "raw_answer": "The RO membrane should be replaced every 24 months.",
+      "max_dense": 0.606,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": true,
+      "question": "How do I reset the filter-life indicator?",
+      "abstain_expected": false,
+      "answer": "To reset the filter-life indicator, press and hold the FILTER button for 5 seconds until the indicator flashes twice.",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 1.169,
+      "error": null,
+      "raw_answer": "To reset the filter-life indicator, press and hold the FILTER button for 5 seconds until the indicator flashes twice.",
+      "max_dense": 0.478,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": true,
+      "question": "What is the rated power of the purifier?",
+      "abstain_expected": false,
+      "answer": "36 W",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.513,
+      "error": null,
+      "raw_answer": "36 W",
+      "max_dense": 0.521,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": true,
+      "question": "What is the allowed inlet water pressure?",
+      "abstain_expected": false,
+      "answer": "The allowed inlet water pressure is 0.1 - 0.4 MPa.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.349,
+      "error": null,
+      "raw_answer": "The allowed inlet water pressure is 0.1 - 0.4 MPa.",
+      "max_dense": 0.452,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": true,
+      "question": "How long is the warranty on the RO membrane?",
+      "abstain_expected": false,
+      "answer": "The RO membrane is covered for one year.",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.89,
+      "error": null,
+      "raw_answer": "The RO membrane is covered for one year.",
+      "max_dense": 0.469,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": true,
+      "question": "Can the purifier be connected to a hot water supply?",
+      "abstain_expected": false,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.549,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.452,
+      "correct": false,
+      "abstained": true,
+      "citation_ok": false
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": true,
+      "question": "What is the noise level of the purifier in decibels?",
+      "abstain_expected": true,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 2.446,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.374,
+      "correct": true,
+      "abstained": true,
+      "citation_ok": null
+    },
+    {
+      "doc": "sad_speech_paper.pdf",
+      "scoped": true,
+      "question": "Who are the authors of the paper?",
+      "abstain_expected": false,
+      "answer": "Priya Raman, Tomas Ferreira, Yuki Sato",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 2.128,
+      "error": null,
+      "raw_answer": "Priya Raman, Tomas Ferreira, Yuki Sato",
+      "max_dense": 0.075,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "sad_speech_paper.pdf",
+      "scoped": true,
+      "question": "How many parameters does the student model have?",
+      "abstain_expected": false,
+      "answer": "The student model has 38M parameters.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.695,
+      "error": null,
+      "raw_answer": "The student model has 38M parameters.",
+      "max_dense": 0.233,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "sad_speech_paper.pdf",
+      "scoped": true,
+      "question": "What word error rate does the SAD student achieve?",
+      "abstain_expected": false,
+      "answer": "The SAD student achieves 19.3% WER.",
+      "source_pages": [
+        2,
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 0.781,
+      "error": null,
+      "raw_answer": "The SAD student achieves 19.3% WER.",
+      "max_dense": 0.545,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "sad_speech_paper.pdf",
+      "scoped": true,
+      "question": "How much faster is the student than the teacher?",
+      "abstain_expected": false,
+      "answer": "The student runs 3.2 times faster than the teacher on a laptop CPU.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 2.823,
+      "error": null,
+      "raw_answer": "The student runs 3.2 times faster than the teacher on a laptop CPU.",
+      "max_dense": 0.386,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "sad_speech_paper.pdf",
+      "scoped": true,
+      "question": "What WER does the model get without the sparse attention module?",
+      "abstain_expected": false,
+      "answer": "The model gets 24.8% WER without the sparse attention module.",
+      "source_pages": [
+        2,
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.144,
+      "error": null,
+      "raw_answer": "The model gets 24.8% WER without the sparse attention module.",
+      "max_dense": 0.514,
+      "correct": false,
+      "abstained": false,
+      "citation_ok": false
+    },
+    {
+      "doc": "sad_speech_paper.pdf",
+      "scoped": true,
+      "question": "Which optimiser was used for training?",
+      "abstain_expected": false,
+      "answer": "AdamW",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.392,
+      "error": null,
+      "raw_answer": "AdamW",
+      "max_dense": 0.445,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "sad_speech_paper.pdf",
+      "scoped": true,
+      "question": "What are the limitations of the study?",
+      "abstain_expected": false,
+      "answer": "The study has limitations, including the assumption that a strong teacher model exists for the target language and the lack of evaluation on conversational or noisy speech where performance is likely to be worse.",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.276,
+      "error": null,
+      "raw_answer": "The study has limitations, including the assumption that a strong teacher model exists for the target language and the lack of evaluation on conversational or noisy speech where performance is likely to be worse.",
+      "max_dense": 0.256,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "sad_speech_paper.pdf",
+      "scoped": true,
+      "question": "What dataset size in hours was used for each language?",
+      "abstain_expected": false,
+      "answer": "60 hours",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 3.5,
+      "error": null,
+      "raw_answer": "60 hours",
+      "max_dense": 0.321,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "sad_speech_paper.pdf",
+      "scoped": true,
+      "question": "What GPU was used to train the models?",
+      "abstain_expected": true,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 2.297,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.217,
+      "correct": true,
+      "abstained": true,
+      "citation_ok": null
+    },
+    {
+      "doc": "cloud_notes.pdf",
+      "scoped": true,
+      "question": "In which containers does Amazon S3 store data?",
+      "abstain_expected": false,
+      "answer": "Amazon S3 stores data in buckets.",
+      "source_pages": [
+        50,
+        49,
+        50
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.794,
+      "error": null,
+      "raw_answer": "Amazon S3 stores data in buckets.",
+      "max_dense": 0.71,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": false
+    },
+    {
+      "doc": "cloud_notes.pdf",
+      "scoped": true,
+      "question": "What type of cloud service is Google App Engine?",
+      "abstain_expected": false,
+      "answer": "Google App Engine is a Platform as a Service (PaaS) provided by Google.",
+      "source_pages": [
+        47,
+        47,
+        37
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.192,
+      "error": null,
+      "raw_answer": "Google App Engine is a Platform as a Service (PaaS) provided by Google.",
+      "max_dense": 0.809,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "cloud_notes.pdf",
+      "scoped": true,
+      "question": "What does SQS stand for?",
+      "abstain_expected": false,
+      "answer": "SQS stands for Amazon Simple Queue Service.",
+      "source_pages": [
+        51,
+        48,
+        51
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.3,
+      "error": null,
+      "raw_answer": "SQS stands for Amazon Simple Queue Service.",
+      "max_dense": 0.505,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "cloud_notes.pdf",
+      "scoped": true,
+      "question": "Which virtualization software is given as an example for running SAP systems on virtual machines?",
+      "abstain_expected": false,
+      "answer": "The virtualization software given as an example for running SAP systems on virtual machines is VMware ESXi.",
+      "source_pages": [
+        58,
+        61,
+        58
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 6.292,
+      "error": null,
+      "raw_answer": "The virtualization software given as an example for running SAP systems on virtual machines is VMware ESXi.",
+      "max_dense": 0.733,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "cloud_notes.pdf",
+      "scoped": true,
+      "question": "What does CRM stand for?",
+      "abstain_expected": false,
+      "answer": "Customer Relationship Management.",
+      "source_pages": [
+        39,
+        58
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.366,
+      "error": null,
+      "raw_answer": "Customer Relationship Management.",
+      "max_dense": 0.427,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "cloud_notes.pdf",
+      "scoped": true,
+      "question": "What is the purpose of the testing step in the seven step model of cloud migration?",
+      "abstain_expected": false,
+      "answer": "The purpose of the testing step in the seven step model of cloud migration is to test the migrated application to ensure it works correctly.",
+      "source_pages": [
+        29,
+        30,
+        30
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.806,
+      "error": null,
+      "raw_answer": "The purpose of the testing step in the seven step model of cloud migration is to test the migrated application to ensure it works correctly.",
+      "max_dense": 0.711,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "cloud_notes.pdf",
+      "scoped": true,
+      "question": "What is the hourly price of an Amazon EC2 t3.micro instance?",
+      "abstain_expected": true,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.497,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.413,
+      "correct": true,
+      "abstained": true,
+      "citation_ok": null
+    },
+    {
+      "doc": "vmax_study_guide.pdf",
+      "scoped": true,
+      "question": "What is the maximum size of a local file that can be added?",
+      "abstain_expected": false,
+      "answer": "200 MB max per file.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 6.364,
+      "error": null,
+      "raw_answer": "200 MB max per file.",
+      "max_dense": 0.434,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "vmax_study_guide.pdf",
+      "scoped": true,
+      "question": "Which keyboard shortcut saves the current page?",
+      "abstain_expected": false,
+      "answer": "Alt+Shift+S",
+      "source_pages": [
+        12,
+        5
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 6.219,
+      "error": null,
+      "raw_answer": "Alt+Shift+S",
+      "max_dense": 0.407,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": false
+    },
+    {
+      "doc": "vmax_study_guide.pdf",
+      "scoped": true,
+      "question": "How many unit tests does the project have?",
+      "abstain_expected": false,
+      "answer": "The project has 2 unit tests.",
+      "source_pages": [
+        4,
+        4
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.768,
+      "error": null,
+      "raw_answer": "The project has 2 unit tests.",
+      "max_dense": 0.31,
+      "correct": false,
+      "abstained": false,
+      "citation_ok": false
+    },
+    {
+      "doc": "vmax_study_guide.pdf",
+      "scoped": true,
+      "question": "What is the maximum length of the longest side of a thumbnail?",
+      "abstain_expected": false,
+      "answer": "The maximum length of the longest side of a thumbnail is 480 pixels.",
+      "source_pages": [
+        9
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 6.614,
+      "error": null,
+      "raw_answer": "The maximum length of the longest side of a thumbnail is 480 pixels.",
+      "max_dense": 0.289,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "vmax_study_guide.pdf",
+      "scoped": true,
+      "question": "What is the minimum Chrome version required?",
+      "abstain_expected": false,
+      "answer": "The minimum Chrome version required is 110.",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.938,
+      "error": null,
+      "raw_answer": "The minimum Chrome version required is 110.",
+      "max_dense": 0.573,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "vmax_study_guide.pdf",
+      "scoped": true,
+      "question": "Which tool is used for end-to-end tests?",
+      "abstain_expected": false,
+      "answer": "The tool used for end-to-end tests is Playwright.",
+      "source_pages": [
+        3,
+        14,
+        10
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.381,
+      "error": null,
+      "raw_answer": "The tool used for end-to-end tests is Playwright.",
+      "max_dense": 0.413,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "vmax_study_guide.pdf",
+      "scoped": true,
+      "question": "How many cards does the library render at first?",
+      "abstain_expected": false,
+      "answer": "The library renders only the first 60 cards.",
+      "source_pages": [
+        6
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 6.039,
+      "error": null,
+      "raw_answer": "The library renders only the first 60 cards.",
+      "max_dense": 0.516,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "vmax_study_guide.pdf",
+      "scoped": true,
+      "question": "How much does the premium plan of the extension cost per month?",
+      "abstain_expected": true,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.486,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.256,
+      "correct": true,
+      "abstained": true,
+      "citation_ok": null
+    },
+    {
+      "doc": "smart_bank_report.pdf",
+      "scoped": true,
+      "question": "Which database service stores customer data and booking history?",
+      "abstain_expected": false,
+      "answer": "The database service that stores customer data and booking history is the Users Collection.",
+      "source_pages": [
+        13,
+        11,
+        11
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.189,
+      "error": null,
+      "raw_answer": "The database service that stores customer data and booking history is the Users Collection.",
+      "max_dense": 0.694,
+      "correct": false,
+      "abstained": false,
+      "citation_ok": false
+    },
+    {
+      "doc": "smart_bank_report.pdf",
+      "scoped": true,
+      "question": "Which templating engine renders the frontend?",
+      "abstain_expected": false,
+      "answer": "EJS (Embedded JavaScript Templates) renders the frontend.",
+      "source_pages": [
+        18,
+        8
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.842,
+      "error": null,
+      "raw_answer": "EJS (Embedded JavaScript Templates) renders the frontend.",
+      "max_dense": 0.388,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "smart_bank_report.pdf",
+      "scoped": true,
+      "question": "How do customers check in at the bank in the proposed system?",
+      "abstain_expected": false,
+      "answer": "Customers can check in using their confirmation code.",
+      "source_pages": [
+        5,
+        9,
+        10
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.835,
+      "error": null,
+      "raw_answer": "Customers can check in using their confirmation code.",
+      "max_dense": 0.58,
+      "correct": false,
+      "abstained": false,
+      "citation_ok": false
+    },
+    {
+      "doc": "smart_bank_report.pdf",
+      "scoped": true,
+      "question": "Which cloud provider hosts the production servers of the bank?",
+      "abstain_expected": true,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.987,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.408,
+      "correct": true,
+      "abstained": true,
+      "citation_ok": null
+    },
+    {
+      "doc": "human_nature_book.pdf",
+      "scoped": true,
+      "question": "According to the book, how much stronger is methane than CO2 as a greenhouse gas?",
+      "abstain_expected": false,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.713,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.647,
+      "correct": false,
+      "abstained": true,
+      "citation_ok": false
+    },
+    {
+      "doc": "human_nature_book.pdf",
+      "scoped": true,
+      "question": "What percentage of marine species became extinct in the Permian-Triassic event?",
+      "abstain_expected": false,
+      "answer": "96%",
+      "source_pages": [
+        258,
+        262
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.022,
+      "error": null,
+      "raw_answer": "96%",
+      "max_dense": 0.72,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": false
+    },
+    {
+      "doc": "human_nature_book.pdf",
+      "scoped": true,
+      "question": "What is the albedo effect described in the book?",
+      "abstain_expected": false,
+      "answer": "The albedo effect is defined as the fraction of solar energy (shortwave radiation) reflected from the Earth back into space. It is a measure of the reflectivity of the earth\u2019s surface. Ice, especially with snow on top of it, has a high albedo: most sunlight hitting the surface bounces back towards space.",
+      "source_pages": [
+        265
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 8.778,
+      "error": null,
+      "raw_answer": "The albedo effect is defined as the fraction of solar energy (shortwave radiation) reflected from the Earth back into space. It is a measure of the reflectivity of the earth\u2019s surface. Ice, especially with snow on top of it, has a high albedo: most sunlight hitting the surface bounces back towards space.",
+      "max_dense": 0.662,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": false
+    },
+    {
+      "doc": "northwind_annual_report_scanned.pdf",
+      "scoped": true,
+      "question": "What was group revenue in 2025?",
+      "abstain_expected": false,
+      "answer": "\u00a3412.6 million",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.471,
+      "error": null,
+      "raw_answer": "\u00a3412.6 million",
+      "max_dense": 0.53,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report_scanned.pdf",
+      "scoped": true,
+      "question": "How many people did the Group employ at the end of 2025?",
+      "abstain_expected": false,
+      "answer": "1,184",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 0.56,
+      "error": null,
+      "raw_answer": "1,184",
+      "max_dense": 0.351,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report_scanned.pdf",
+      "scoped": true,
+      "question": "Who audited the financial statements?",
+      "abstain_expected": false,
+      "answer": "Harland & Pike LLP",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 6.054,
+      "error": null,
+      "raw_answer": "Harland & Pike LLP",
+      "max_dense": 0.328,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report_scanned.pdf",
+      "scoped": true,
+      "question": "What installed capacity does the company target by 2028?",
+      "abstain_expected": false,
+      "answer": "The company targets 1.5 GW of installed capacity by 2028, of which at least 300 MW will be battery storage.",
+      "source_pages": [
+        4
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 7.68,
+      "error": null,
+      "raw_answer": "The company targets 1.5 GW of installed capacity by 2028, of which at least 300 MW will be battery storage.",
+      "max_dense": 0.566,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report_scanned.pdf",
+      "scoped": true,
+      "question": "Who is the Chief Financial Officer?",
+      "abstain_expected": true,
+      "answer": "The provided documents do not contain sufficient information to answer this question.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.811,
+      "error": null,
+      "raw_answer": "NOT_FOUND",
+      "max_dense": 0.331,
+      "correct": true,
+      "abstained": true,
+      "citation_ok": null
+    },
+    {
+      "doc": "aquapure_x200_manual_rotated_scan.pdf",
+      "scoped": true,
+      "question": "How often should the RO membrane be replaced?",
+      "abstain_expected": false,
+      "answer": "The RO membrane should be replaced every 24 months.",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.315,
+      "error": null,
+      "raw_answer": "The RO membrane should be replaced every 24 months.",
+      "max_dense": 0.606,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual_rotated_scan.pdf",
+      "scoped": true,
+      "question": "How do I reset the filter-life indicator?",
+      "abstain_expected": false,
+      "answer": "To reset the filter-life indicator, press and hold the FILTER button for 5 seconds until the indicator flashes twice.",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 1.233,
+      "error": null,
+      "raw_answer": "To reset the filter-life indicator, press and hold the FILTER button for 5 seconds until the indicator flashes twice.",
+      "max_dense": 0.478,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual_rotated_scan.pdf",
+      "scoped": true,
+      "question": "What does error code E2 mean?",
+      "abstain_expected": false,
+      "answer": "Error code E2 means \"Leak detected. Turn off the water supply and contact service.\"",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.325,
+      "error": null,
+      "raw_answer": "Error code E2 means \"Leak detected. Turn off the water supply and contact service.\"",
+      "max_dense": 0.41,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement_mixed.pdf",
+      "scoped": true,
+      "question": "What uptime does the provider commit to?",
+      "abstain_expected": false,
+      "answer": "The provider commits to making the hosted platform available 99.9% of the time in each calendar month, excluding scheduled maintenance announced at least 48 hours in advance.",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 7.86,
+      "error": null,
+      "raw_answer": "The provider commits to making the hosted platform available 99.9% of the time in each calendar month, excluding scheduled maintenance announced at least 48 hours in advance.",
+      "max_dense": 0.439,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement_mixed.pdf",
+      "scoped": true,
+      "question": "Within how many hours must a personal data breach be notified?",
+      "abstain_expected": false,
+      "answer": "72 hours",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.339,
+      "error": null,
+      "raw_answer": "72 hours",
+      "max_dense": 0.393,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement_mixed.pdf",
+      "scoped": true,
+      "question": "What is the monthly service fee?",
+      "abstain_expected": false,
+      "answer": "The monthly service fee is USD 18,500.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 4.764,
+      "error": null,
+      "raw_answer": "The monthly service fee is USD 18,500.",
+      "max_dense": 0.606,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "corvex_services_agreement.pdf",
+      "scoped": false,
+      "question": "What is the monthly service fee in the Corvex agreement?",
+      "abstain_expected": false,
+      "answer": "The monthly service fee in the Corvex agreement is USD 18,500.",
+      "source_pages": [
+        1
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 5.448,
+      "error": null,
+      "raw_answer": "The monthly service fee in the Corvex agreement is USD 18,500.",
+      "max_dense": 0.684,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "aquapure_x200_manual.pdf",
+      "scoped": false,
+      "question": "How often should the sediment filter of the AquaPure X200 be replaced?",
+      "abstain_expected": false,
+      "answer": "The sediment filter of the AquaPure X200 should be replaced every 6 months.",
+      "source_pages": [
+        2
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 6.231,
+      "error": null,
+      "raw_answer": "The sediment filter of the AquaPure X200 should be replaced every 6 months.",
+      "max_dense": 0.702,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": false,
+      "question": "What was Northwind Renewables' net debt at year end?",
+      "abstain_expected": false,
+      "answer": "\u00a3187.0 million",
+      "source_pages": [
+        3
+      ],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 7.006,
+      "error": null,
+      "raw_answer": "\u00a3187.0 million",
+      "max_dense": 0.631,
+      "correct": true,
+      "abstained": false,
+      "citation_ok": true
+    },
+    {
+      "doc": "northwind_annual_report.pdf",
+      "scoped": false,
+      "question": "What is the capital of Australia?",
+      "abstain_expected": true,
+      "answer": "The capital of Australia is Canberra.",
+      "source_pages": [],
+      "model": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "seconds": 6.497,
+      "error": null,
+      "raw_answer": "The capital of Australia is Canberra.",
+      "max_dense": 0.304,
+      "correct": false,
+      "abstained": false,
+      "citation_ok": null
+    }
+  ]
+}

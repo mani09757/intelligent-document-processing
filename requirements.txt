@@ -1,13 +1,28 @@
-fastapi>=0.115.0,<1.0.0
-uvicorn[standard]>=0.30.0,<1.0.0
-sqlalchemy>=2.0.0,<3.0.0
-psycopg[binary]>=3.2.0,<4.0.0
-alembic>=1.13.0,<2.0.0
-pydantic-settings>=2.4.0,<3.0.0
-python-multipart>=0.0.9,<1.0.0
-pytest>=8.0.0,<9.0.0
-pytest-asyncio>=0.23.0,<1.0.0
-httpx>=0.27.0,<1.0.0
-PyMuPDF>=1.24.0,<2.0.0
-pytesseract>=0.3.10,<1.0.0
-Pillow>=10.0.0,<11.0.0
+# Web API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+python-multipart>=0.0.9          # file uploads and the OAuth2 login form
+pydantic[email]>=2.7,<3.0        # EmailStr validation
+pydantic-settings>=2.7,<3.0
+
+# Database
+sqlalchemy>=2.0.30,<3.0
+asyncpg>=0.29,<1.0               # PostgreSQL driver
+alembic>=1.13,<2.0
+
+# Authentication and rate limiting
+bcrypt>=4.1,<6.0
+python-jose>=3.4,<4.0            # 3.4+ contains the fixes for CVE-2024-33663/33664
+slowapi>=0.1.9,<1.0
+
+# PDF text and OCR (the Tesseract program itself is installed separately)
+pymupdf>=1.24,<2.0
+pytesseract>=0.3.10,<1.0
+Pillow>=10.0
+
+# Embeddings, vector index, local LLM
+sentence-transformers>=3.0,<4.0
+torch>=2.2,<3.0
+faiss-cpu>=1.8,<2.0
+numpy>=1.26,<3.0
+llama-cpp-python>=0.3.0

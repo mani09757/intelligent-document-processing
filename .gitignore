@@ -58,3 +58,10 @@ htmlcov/
 # Database & Logs
 *.log
 *.sqlite
+
+# Local data: models, vector index, scratch output
+data/
+scratch/
+
+# Personal explanation notes (kept locally, not published)
+docs/
